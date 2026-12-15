@@ -1,0 +1,15 @@
+test_all_bundled_clips (test_research_revision.ResearchTests.test_all_bundled_clips) ... ok
+test_constant_neutral (test_research_revision.ResearchTests.test_constant_neutral) ... ok
+test_even_smoothing (test_research_revision.ResearchTests.test_even_smoothing) ... ok
+test_gaps_rejected (test_research_revision.ResearchTests.test_gaps_rejected) ... ok
+test_grouped_ridge (test_research_revision.ResearchTests.test_grouped_ridge) ... ok
+test_insufficient_regions (test_research_revision.ResearchTests.test_insufficient_regions) ... ok
+test_real_render_pure_controls (test_research_revision.ResearchTests.test_real_render_pure_controls) ... ok
+test_reserve_dominant_and_minority (test_research_revision.ResearchTests.test_reserve_dominant_and_minority) ... ok
+test_short_peak (test_research_revision.ResearchTests.test_short_peak) ... ok
+test_zero_weight_no_region (test_research_revision.ResearchTests.test_zero_weight_no_region) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.447s
+
+OK
